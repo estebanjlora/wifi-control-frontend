@@ -1,0 +1,114 @@
+
+/* src/styles/Dashboard.css */
+
+/* Contenedor general del Dashboard */
+.dashboard {
+  display: block;
+}
+
+.dashboard h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+}
+
+.dashboard p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Grid principal: 1 columna en móvil, 2 en pantallas medianas+ */
+.dashboard__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+@media (min-width: 768px) {
+  .dashboard__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== Columna izquierda: Generar QR ===== */
+
+/* Grupo de campo (label + control) */
+.dashboard__field {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.dashboard__field label {
+  font-size: 0.95rem;
+}
+
+/* Controles (select/input) coherentes con tema */
+.dashboard__field select,
+.dashboard__field input,
+.dashboard__actions button {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #0b1220; /* consistente con el tema oscuro */
+  color: var(--text);
+  outline: none;
+}
+
+.dashboard__field select:focus,
+.dashboard__field input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(11, 95, 255, 0.15);
+}
+
+/* Botonera/acciones */
+.dashboard__actions {
+  margin-top: 12px;
+}
+
+.dashboard__actions button {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #1f2937;
+}
+
+.dashboard__actions button:hover {
+  filter: brightness(1.05);
+}
+
+/* Contenedor del QR generado */
+.dashboard__qr {
+  margin-top: 16px;
+  display: grid;
+  justify-content: start;
+}
+
+/* ===== Columna derecha: Estadísticas ===== */
+
+.dashboard__stats {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.dashboard__stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.dashboard__stat-label {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.dashboard__stat-value {
+  font-weight: 700;
+  font-size: 1.2rem;
+}

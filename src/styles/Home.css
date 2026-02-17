@@ -1,0 +1,103 @@
+
+/* src/styles/Home.css */
+
+/* Contenedor principal de la pantalla Home */
+.home {
+  min-height: calc(100vh - 56px); /* respeta el header de .app__header */
+  display: grid;
+  align-items: center;
+  padding: 24px;
+}
+
+/* Tarjeta centrada (coherente con .card global) */
+.home__card {
+  background: var(--panel);
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Título y subtítulo (alineados a jerarquía de Dashboard) */
+.home__title {
+  margin: 0 0 6px 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.home__subtitle {
+  margin: 0 0 16px 0;
+  color: var(--muted);
+}
+
+/* Formulario y campos */
+.home__form {
+  display: grid;
+  gap: 12px;
+}
+
+.home__field {
+  display: grid;
+  gap: 6px;
+}
+
+.home__label {
+  font-size: 0.95rem;
+}
+
+.home__input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #0b1220; /* combinación usada en App.css para paneles oscuros */
+  color: var(--text);
+  outline: none;
+}
+
+.home__input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(11, 95, 255, 0.15);
+}
+
+/* Mensaje de error */
+.home__error {
+  color: #fca5a5;
+  background: rgba(252, 165, 165, 0.08);
+  border: 1px solid rgba(252, 165, 165, 0.35);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.95rem;
+}
+
+/* Botón de enviar (coherente con el color primario) */
+.home__submit {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.home__submit:hover {
+  filter: brightness(1.05);
+}
+
+.home__submit:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* Responsivo básico */
+@media (min-width: 768px) {
+  .home {
+    padding: 32px;
+  }
+
+  .home__card {
+    padding: 24px;
+  }
+}
